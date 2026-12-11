@@ -3,7 +3,7 @@ build/
 dist/
 .dist/
 coverage/
-data/
+/data/
 public/uploads/
 .DS_Store
 *.log
