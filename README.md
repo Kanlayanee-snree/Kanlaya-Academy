@@ -17,7 +17,7 @@ An interactive isometric pixel-art portfolio RPG for **Kanlayanee Sangnaree (Pan
 - `npm install` (uses `.npmrc` with `legacy-peer-deps=true` for Vite 8 + esbuild compatibility)
 - `npm run dev` — start local dev server on port 3000
 - `npm test` — run unit & component tests
-- `npm run lint` — TypeScript typecheck
+- `npm run lint` — TypeScript typechecks the API/server and Vite client configurations
 - `npm run build` — production build
 
 ## Vercel Functions
@@ -25,6 +25,10 @@ An interactive isometric pixel-art portfolio RPG for **Kanlayanee Sangnaree (Pan
 The API function is native Node ESM. Relative imports in its deployed graph use
 `.js` specifiers; TypeScript and Vite resolve those specifiers to the source
 `.ts` modules during local development and builds.
+
+`tsconfig.json` is intentionally scoped to the Vercel API/server graph. Browser
+types, including `vite/client`, live in `tsconfig.client.json` so function
+compilation does not depend on Vite client declarations.
 
 ## Implemented Milestones
 
