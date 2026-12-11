@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Start Vite Dev Server",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "npm run dev"
+    },
+    {
+      "name": "Run Vitest Suite",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "npm test"
+    },
+    {
+      "name": "Install & Start Dev Server",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "npm install && npm run dev"
+    }
+  ]
+}
