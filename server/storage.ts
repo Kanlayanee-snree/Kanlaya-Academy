@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
-import { DEFAULT_PORTFOLIO_SNAPSHOT, PortfolioSnapshot } from '../src/data/academyData';
+import { DEFAULT_PORTFOLIO_SNAPSHOT } from '../src/data/academyData.js';
+import type { PortfolioSnapshot } from '../src/data/academyData.js';
 
 const ROOT_DIR = path.resolve(import.meta.dirname, '..');
 const DATA_FILE = path.join(ROOT_DIR, 'data', 'portfolio.json');

@@ -1,6 +1,6 @@
 import express, { NextFunction, Request, Response } from 'express';
 import path from 'path';
-import { PortfolioSnapshot } from '../src/data/academyData';
+import type { PortfolioSnapshot } from '../src/data/academyData.js';
 import {
   SESSION_COOKIE_NAME,
   createSessionToken,
@@ -9,12 +9,12 @@ import {
   parseCookieHeader,
   verifyPasscode,
   verifySessionToken,
-} from './auth';
+} from './auth.js';
 import {
   readPortfolioSnapshot,
   uploadPortfolioAsset,
   writePortfolioSnapshot,
-} from './storage';
+} from './storage.js';
 
 const ALLOWED_EXTENSIONS = new Set(['.pdf', '.png', '.jpg', '.jpeg', '.webp']);
 const MAX_UPLOAD_BYTES = 10 * 1024 * 1024;

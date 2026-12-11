@@ -20,6 +20,12 @@ An interactive isometric pixel-art portfolio RPG for **Kanlayanee Sangnaree (Pan
 - `npm run lint` — TypeScript typecheck
 - `npm run build` — production build
 
+## Vercel Functions
+
+The API function is native Node ESM. Relative imports in its deployed graph use
+`.js` specifiers; TypeScript and Vite resolve those specifiers to the source
+`.ts` modules during local development and builds.
+
 ## Implemented Milestones
 
 - **Milestone 0**: VS Code workspace (`alderwood-academy.code-workspace`, `.vscode/tasks.json`, `.vscode/launch.json`), Vitest + Testing Library test harness.

@@ -1,4 +1,5 @@
-import { RESUME_MOCK_DATA, ResumeData } from './resumeMockData';
+import { RESUME_MOCK_DATA } from './resumeMockData.js';
+import type { ResumeData } from './resumeMockData.js';
 
 export type RoomId =
   | 'tree-of-knowledge'
